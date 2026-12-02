@@ -37,7 +37,7 @@
       '<button type="button" class="npm-pop__x" aria-label="Close">&times;</button>' +
       '<img class="npm-pop__logo" src="/logo.png" alt="">' +
       '<h2 id="npm-pop-title">Join the crew</h2>' +
-      '<p class="npm-pop__lead">New batches and studio news from my Warsaw workshop. My Black Friday code goes to subscribers only.</p>' +
+      '<p class="npm-pop__lead">New batches and studio news from my Warsaw workshop. Subscribers hear about new pieces first.</p>' +
       '<div class="sib-form"><div id="sib-form-container" class="sib-form-container">' +
         '<div id="error-message" class="sib-form-message-panel" role="alert"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Your subscription could not be saved. Please try again.</span></div></div>' +
         '<div id="success-message" class="sib-form-message-panel" role="status"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Thank you for subscribing! Welcome to the crew. Check your inbox for a hello from me.</span></div></div>' +
