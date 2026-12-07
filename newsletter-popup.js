@@ -1,7 +1,7 @@
 // Gentle newsletter pop-up: shows once (after 15 s or half-page scroll), easy to close.
 // Uses the same Brevo form as /newsletter; Brevo's main.js is loaded only when the pop-up opens.
 (function () {
-  var KEY = 'npm-popup-seen';
+  var KEY = 'npm-popup-seen-10';
   function seen() { try { return localStorage.getItem(KEY); } catch (e) { return '1'; } }
   function remember() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} }
   if (seen() || /^\/newsletter/.test(location.pathname)) return;
@@ -37,10 +37,10 @@
       '<button type="button" class="npm-pop__x" aria-label="Close">&times;</button>' +
       '<img class="npm-pop__logo" src="/logo.png" alt="">' +
       '<h2 id="npm-pop-title">Join the crew</h2>' +
-      '<p class="npm-pop__lead">New batches and studio news from my Warsaw workshop. Subscribers hear about new pieces first.</p>' +
+      '<p class="npm-pop__lead">Get <strong>10% off your first order</strong>. New pieces and studio news from my Warsaw workshop, one or two emails a month.</p>' +
       '<div class="sib-form"><div id="sib-form-container" class="sib-form-container">' +
         '<div id="error-message" class="sib-form-message-panel" role="alert"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Your subscription could not be saved. Please try again.</span></div></div>' +
-        '<div id="success-message" class="sib-form-message-panel" role="status"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Thank you for subscribing! Welcome to the crew. Check your inbox for a hello from me.</span></div></div>' +
+        '<div id="success-message" class="sib-form-message-panel" role="status"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Thank you for subscribing! Welcome to the crew. Check your inbox, your 10% code is on its way.</span></div></div>' +
         '<div id="sib-container" class="sib-container--large sib-container--vertical">' +
           '<form id="sib-form" method="POST" action="https://b8adc214.sibforms.com/serve/MUIFACLi_tBiWR3XpdHJRrPBzdrN5wBkCyGUnvnCy6T218Ar5OTsa0GwxbCLdWvQyYjQC67KyYtQgNifUkaejvSmLafrYe8oAKTeeacpFtMDww4caVTHV5rMWf74YUXqmXCdD2KrTlWNs_FR3cK0OAlGg7VHuBHd8FW0RYX3QApHU5hjVJRKwJAw-OQySJ9rROyieGB3nVEnd7NMIA==" data-type="subscription">' +
             '<div class="sib-input sib-form-block npm-pop__field"><div class="form__entry entry_block"><div class="form__label-row">' +
