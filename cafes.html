@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Cafés &amp; Shops | N.P.made, Handmade Cups from Warsaw</title>
+<meta name="description" content="Handmade stoneware cups, cortado cups and mugs for cafés, restaurants and shops in Warsaw. Designed by a former fine dining chef, in stock and delivered by hand.">
+<link rel="canonical" href="https://npmadestudio.com/cafes">
+<meta property="og:title" content="For Cafés &amp; Shops | N.P.made">
+<meta property="og:description" content="Handmade cups for cafés and shops in Warsaw, designed by a former fine dining chef.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://npmadestudio.com/cafes">
+<meta property="og:image" content="https://npmadestudio.com/og-image.jpg">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F7F1E6;
+    --ink:#2B2723;
+    --muted:#6B6258;
+    --line:#DDD2BF;
+    --olive:#836A10;
+    --olive-dark:#5E4C0B;
+    --sage:#6B7159;
+    --sage-dark:#646B52;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--olive);
+    color:var(--ink);
+    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;
+    line-height:1.6;
+    padding:24px max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left));
+    min-height:100vh;
+  }
+  main{max-width:560px;margin:0 auto;padding:44px 24px 32px;text-align:center;background:var(--cream);border:1px solid var(--olive-dark);border-radius:3px}
+  .topbar{margin:-24px calc(-1*max(16px,env(safe-area-inset-right))) 24px calc(-1*max(16px,env(safe-area-inset-left)));position:sticky;top:0;z-index:1;background:var(--sage-dark);color:var(--cream);overflow:hidden;white-space:nowrap;font-size:.85rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;line-height:1;padding:8px 0}
+  .topbar .track{display:inline-flex;align-items:baseline;animation:ticker 40s linear infinite}
+  .topbar .track span{padding:0 1.4em}
+  .topbar .track i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#D9B53A;transform:translateY(calc(3px - .33em))}
+  @keyframes ticker{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+  @media (prefers-reduced-motion:reduce){.topbar .track{animation-duration:70s}}
+  .logo{width:104px;height:auto;display:block;margin:0 auto 14px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  h1{font-size:2rem;line-height:1.2;font-weight:normal;margin:0 0 6px;letter-spacing:.01em}
+  .tag{
+    font-size:.95rem;font-weight:600;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 24px;
+  }
+  .bio{font-size:1.3rem;line-height:1.5;margin:0 auto 32px;max-width:440px;text-wrap:balance}
+  .soon{
+    max-width:380px;margin:0 auto 14px;padding:18px 18px;background:var(--sage);color:var(--cream);
+    border-radius:2px;text-align:center;
+  }
+  .soon strong{display:block;font-size:1.25rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  .soon span{display:block;font-size:1.15rem;line-height:1.35;margin-top:6px;color:var(--cream)}
+  .soon i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#D9B53A;margin-right:10px;vertical-align:middle;animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){.soon i{animation:none}}
+  .actions{display:flex;flex-direction:column;gap:12px;align-items:stretch;max-width:380px;margin:0 auto}
+  .btn{
+    display:block;font-size:1.15rem;font-weight:700;letter-spacing:.06em;
+    text-decoration:none;padding:15px 24px;border-radius:2px;
+  }
+  .btn-main{background:var(--olive);color:var(--cream);font-weight:bold}
+  .btn-main:hover{background:var(--olive-dark)}
+  .btn-news{position:relative;overflow:hidden}
+  .btn-news::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,244,214,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite;pointer-events:none}
+  @keyframes shine{0%{left:-60%}45%,100%{left:130%}}
+  .btn-news svg{animation:ring 3.2s ease-in-out infinite;transform-origin:50% 20%}
+  @keyframes ring{0%,48%,100%{transform:rotate(0)}52%{transform:rotate(-12deg)}56%{transform:rotate(10deg)}60%{transform:rotate(-6deg)}64%{transform:rotate(0)}}
+  @media (prefers-reduced-motion:reduce){.btn-news::after,.btn-news svg{animation:none}}
+  .plate{display:block;width:100%;max-width:380px;height:auto;margin:0 auto 28px}
+  .disc{display:block;width:100%;max-width:380px;height:auto;margin:0 auto 22px}
+  .bts{margin:10px 0 -4px;text-align:center;font-size:1.05rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--olive-dark)}
+  .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+  .btn-icon{display:flex;align-items:center;justify-content:center;gap:10px}
+  .btn-icon svg{width:1.25em;height:1.25em;flex:none;fill:currentColor}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream)}
+  .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .custom{margin:40px auto 0;padding-top:28px;border-top:1px solid var(--line);max-width:440px}
+  .custom h2{font-size:1.5rem;font-weight:600;margin:0 0 8px}
+  .custom p{margin:0 0 14px;font-size:1.15rem;color:var(--muted)}
+  .mail{
+    font-size:1.15rem;font-weight:600;color:var(--ink);
+    text-underline-offset:4px;
+  }
+  footer{
+    font-size:.95rem;color:var(--muted);margin-top:44px;
+  }
+  @media (min-width:900px) and (hover:hover) and (pointer:fine){.topbar{max-width:880px;margin:0 auto;border-radius:3px 3px 0 0}main{border-top:0;border-radius:0 0 3px 3px}}
+  @media (min-width:900px){main{max-width:880px;padding:56px 56px 40px}.bio,.custom{max-width:560px}.plate,.disc{max-width:480px}.soon,.actions{max-width:440px}}
+
+  .back{display:inline-block;margin:0 0 18px;font-size:1.05rem;font-weight:600;letter-spacing:.06em;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--ink)}
+  .story{max-width:560px;margin:0 auto 36px;text-align:left}
+  .story p{font-size:1.2rem;line-height:1.6;margin:0 0 18px}
+  .story .lead{font-size:1.35rem}
+  .sign{font-size:2rem;font-style:italic;font-weight:600;text-align:center;margin:28px 0 0}
+  .plate.about-photo{max-width:300px;margin:32px auto 0}
+  .story-link{display:inline-block;margin:-16px 0 28px;font-size:1.15rem;font-weight:600;color:var(--ink);text-underline-offset:4px}
+  /* 2026-12 style refresh ("Gallery" direction), same as the homepage */
+  :root{--bone:#F4EFE6;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  html,body{overflow-x:hidden}
+  body{background:var(--bone);padding:0 max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left))}
+  .topbar{margin:0 calc(-1*max(18px,env(safe-area-inset-right))) 0 calc(-1*max(18px,env(safe-area-inset-left)));font-family:var(--sans);font-size:.72rem;font-weight:600;padding:9px 0}
+  main{background:transparent;border:0;border-radius:0;padding:40px 0 40px}
+  .tag,.back,.story p,.story-link,footer{font-family:var(--sans)}
+  .tag{font-size:.75rem;letter-spacing:.24em}
+  .story p{font-size:1.05rem;line-height:1.7}
+  .story .lead{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.45rem;line-height:1.45}
+  .sign{font-family:"Cormorant Garamond",Georgia,serif}
+  .btn{font-family:var(--sans);font-size:.95rem;font-weight:600;letter-spacing:.08em}
+  .actions .btn-news{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.15rem;font-weight:700;letter-spacing:.06em}
+  @media (min-width:900px){.topbar{max-width:none;border-radius:0}main{max-width:1120px;padding:56px 0 48px}.story{max-width:640px}}
+  /* /cafes page: "menu card" layout */
+  .hero-img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto 26px;aspect-ratio:4/5;object-fit:cover}
+  h1.page{font-size:2.4rem;font-weight:500;margin:0 0 10px}
+  .intro{max-width:600px;margin:0 auto 36px;font-family:var(--sans);font-size:1.05rem;line-height:1.7}
+  .intro .quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.45rem;line-height:1.45;margin:0 0 16px}
+  .menu{max-width:640px;margin:0 auto 40px;text-align:left;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 0}
+  .menu h2{text-align:center;font-size:.8rem;font-family:var(--sans);font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  .dish{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;padding:16px 0;border-top:1px dotted var(--line)}
+  .dish:first-of-type{border-top:0}
+  .dish img{width:84px;height:84px;object-fit:cover;display:block}
+  .dish h3{margin:0;font-size:1.35rem;font-weight:600;line-height:1.2}
+  .dish p{margin:4px 0 0;font-family:var(--sans);font-size:.95rem;line-height:1.5;color:var(--muted)}
+  .dish .spec{font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-dark);margin-top:6px}
+  .terms{max-width:640px;margin:0 auto 40px;display:grid;grid-template-columns:1fr;gap:14px;text-align:left}
+  .term{background:#EDE6D8;padding:18px 20px}
+  .term h3{margin:0 0 4px;font-size:1.3rem;font-weight:600}
+  .term p{margin:0;font-family:var(--sans);font-size:.95rem;line-height:1.55;color:var(--ink)}
+  @media (min-width:700px){.terms{grid-template-columns:repeat(3,1fr)}}
+  .cta{max-width:440px;margin:0 auto 30px}
+  .cta p{font-family:var(--sans);font-size:1rem;color:var(--muted);margin:10px 0 0}
+  .pl{max-width:600px;margin:30px auto 0;padding-top:24px;border-top:1px solid var(--line);font-family:var(--sans);font-size:.95rem;line-height:1.6;color:var(--muted)}
+  .pl strong{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="topbar"><p class="still sr" style="margin:0">Handcrafted in Warsaw · One of a kind</p><div class="track" aria-hidden="true"><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i><span>Handcrafted in Warsaw</span><i></i><span>One of a kind</span><i></i></div></div>
+<main>
+  <a class="back" href="/">&larr; Home</a>
+  <p class="tag">For caf&eacute;s, restaurants &amp; shops &middot; Warsaw</p>
+  <h1 class="page">Cups made for service</h1>
+  <img class="hero-img" src="img/mugs-together.jpg" alt="A stack of handmade Bone White stoneware mugs" width="640" height="800">
+
+  <div class="intro">
+    <p class="quote">&ldquo;I was a fine dining chef for 17 years. I design my cups the way I&rsquo;d want them in service.&rdquo;</p>
+    <p>A good weight in the hand, a comfortable rim, a foot that stacks. Every piece is thrown on the wheel in my Warsaw studio and glazed in satin Bone White or Sage Green. The cups below are ready now, and I deliver them in Warsaw myself.</p>
+  </div>
+
+  <section class="menu" aria-labelledby="menu-h">
+    <h2 id="menu-h">The menu</h2>
+    <div class="dish"><img src="img/cortado-cup-white.jpg" alt="Carved cortado cup in Bone White" width="640" height="800" loading="lazy"><div><h3>Cortado cup</h3><p>Carved, faceted sides that are easy to hold. For cortado, flat white or a small filter.</p><p class="spec">150&ndash;170 ml &middot; Bone White, Sage Green</p></div></div>
+    <div class="dish"><img src="img/cup.jpg" alt="Two handleless stoneware cups, Sage Green and Bone White" width="640" height="800" loading="lazy"><div><h3>Handleless cup</h3><p>The everyday cup: coffee, tea or water on the table.</p><p class="spec">200 ml &middot; Bone White, Sage Green</p></div></div>
+    <div class="dish"><img src="img/mug.jpg" alt="Handmade stoneware mugs in Bone White and Sage Green" width="640" height="800" loading="lazy"><div><h3>Mug</h3><p>A generous handle and a thick wall that keeps the drink warm.</p><p class="spec">300 ml &middot; Bone White, Sage Green</p></div></div>
+    <div class="dish"><img src="img/incense-footed-white.jpg" alt="Footed incense holder in Bone White" width="640" height="800" loading="lazy"><div><h3>For your shelf</h3><p>Incense holders, candle plates and small vases for concept stores and caf&eacute; shelves.</p><p class="spec">Bone White, Sage Green</p></div></div>
+  </section>
+
+  <section class="terms" aria-label="How it works">
+    <div class="term"><h3>Caf&eacute;s</h3><p>Sets of 12 or 24 cups for your own service, at a wholesale price.</p></div>
+    <div class="term"><h3>Shops</h3><p>Wholesale from 6 pieces, mixed shapes and glazes.</p></div>
+    <div class="term"><h3>Try first</h3><p>I can bring a cup to your caf&eacute; so you can use it for a few days.</p></div>
+  </section>
+
+  <div class="cta">
+    <a class="btn btn-main" href="mailto:info@npmadestudio.com?subject=Cups%20for%20my%20caf%C3%A9" data-goatcounter-click="cafes-mail" data-goatcounter-title="Kávézós oldal: e-mail">Ask for my price sheet</a>
+    <p>Or write to me at <a class="mail" href="mailto:info@npmadestudio.com?subject=Cups%20for%20my%20caf%C3%A9">info@npmadestudio.com</a></p>
+  </div>
+
+  <p class="pl"><strong>Po polsku:</strong> r&#281;cznie toczone kubki i fili&#380;anki dla kawiarni i sklep&oacute;w w Warszawie, dost&#281;pne od r&#281;ki. Prosz&#281; pisa&#263; po angielsku: info@npmadestudio.com.</p>
+
+  <footer><a href="/" style="color:inherit">Home</a> &middot; <a href="/about" style="color:inherit">About</a> &middot; &copy; N.P.made</footer>
+</main>
+<script data-goatcounter="https://npmade.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
